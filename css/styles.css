@@ -545,6 +545,17 @@ a.card-link:hover { text-decoration: underline; }
 
 /* ---------- Resources / Plan Your Trip ---------- */
 
+/* Follow-up contact under a resource card's main link: the lodging partner's
+   phone and email sit below "Find your hotel" without competing with it. */
+.resource-secondary {
+  margin: 0.6em 0 0;
+  font-size: 0.82rem;
+  color: var(--gray);
+}
+
+.resource-secondary a { color: var(--accent-text); font-weight: 600; }
+.resource-secondary a:hover { text-decoration: underline; }
+
 .resource-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

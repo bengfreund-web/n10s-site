@@ -304,6 +304,15 @@ All generated from `~/Downloads/National 10s Logo.png`. Regenerating them needs 
   branding. Only one match photo shipped. The other two in the varsity/TRY libraries show
   girls' teams, which conflicts with boys-only 2027 divisions. Needs 3–5 boys middle school /
   U16 match and sideline shots, plus a Bozeman or mountain backdrop.
+- **Lodging.** Booked through HBC Event Services on Roomvy:
+  `https://booking.roomvy.com/events/8c59395a-ce75-4de7-b7a7-d28e8bc16357?checkIn=2027-05-14&checkOut=2027-05-16`.
+  The query string pre-fills 14-16 May 2027, so a team lands on Bozeman hotels priced for the
+  event with drive times from the venue, not on an empty search. Same partner and same card
+  copy as the Montana Invitational site, which has its own event UUID and April dates - do not
+  copy one event's link to the other. HBC support, shown on the card and in the FAQ, is
+  505-346-0522 / support@hbceventservices.com, both taken from the booking page itself.
+  Linked twice: the Accommodation card in Plan Your Trip and the "How do we find lodging?"
+  FAQ answer.
 - **Analytics.** No tag on the page. The varsity site has none to carry over, so a property has
   to be created first.
 - **Socials.** The footer links `https://www.instagram.com/national10s/`, the championship's own
